@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    container_name: react-app
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    # Chạy dev server của Vite, bind ra host 0.0.0.0 để truy cập được từ bên ngoài container
+    command: npm run dev -- --host
+    environment:
+      - NODE_ENV=development
