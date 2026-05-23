@@ -13,7 +13,7 @@ interface ReceiveSignalPayload {
 }
 
 // Kết nối tới NestJS Backend dưới local
-const socket: Socket = io('https://minhlam-v0.be-learning.io.vn');
+const socket: Socket = io('https://test1.ngocthang.io.vn');
 
 export default function Call(): React.ReactElement {
   const [myId, setMyId] = useState<string>('');
